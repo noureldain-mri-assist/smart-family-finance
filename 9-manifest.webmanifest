@@ -1,0 +1,52 @@
+{
+  "name": "مدير المال الذكي — الإدارة المالية الشخصية والعائلية",
+  "short_name": "مدير المال",
+  "description": "نظام محاسبي ذكي لإدارة الدخل والمصروفات والميزانيات والديون والمدخرات مع مساعد صوتي ومحاسب شخصي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تسجيل بالصوت",
+      "url": "./index.html#/voice",
+      "description": "أضف مصروف أو دخل بالكلام"
+    },
+    {
+      "name": "لوحة التحكم",
+      "url": "./index.html#/dashboard"
+    },
+    {
+      "name": "المحاسب الذكي",
+      "url": "./index.html#/accountant"
+    }
+  ]
+}
